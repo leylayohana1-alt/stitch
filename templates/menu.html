@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú - Dulce Edén</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/estilos.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="/" class="logo">🍰 Dulce Edén</a>
+        <div class="nav-links">
+            <a href="/">Inicio</a>
+            <a href="/menu">Menú</a>
+            <a href="/carrito">🛒 Carrito</a>
+            <a href="/registro">Registro</a>
+        </div>
+    </nav>
+
+    <div class="menu-container">
+        <h1>Nuestras Especialidades</h1>
+        
+        <div class="menu-grid">
+            
+            <a href="/pasteles" class="menu-card">
+                <img src="https://www.cocinadelirante.com/800x600/filters:format(webp):quality(75)/sites/default/files/images/2023/08/receta-de-pastel-de-chocolate-facil.jpg" alt="Pasteles">
+                <div class="menu-card-body">
+                    <h3>Pasteles</h3>
+                    <p>Explora nuestras tortas artesanales de chocolate, fresa, cumpleaños y bodas.</p>
+                </div>
+            </a>
+
+            <a href="/bebidas" class="menu-card">
+                <img src="https://www.cabucoffee.com/newimages/Guia-Cappuccino.jpg" alt="Bebidas">
+                <div class="menu-card-body">
+                    <h3>Bebidas</h3>
+                    <p>Acompaña tu día con un delicioso Cappuccino o un Café Latte caliente.</p>
+                </div>
+            </a>
+
+            <a href="/panes_dulces" class="menu-card">
+                <img src="https://cdn.vegkit.com/wp-content/uploads/sites/2/2024/02/18160130/berry_muffins_1.jpg" alt="Panes y Dulces">
+                <div class="menu-card-body">
+                    <h3>Panes y Dulces</h3>
+                    <p>Prueba nuestras ricas trufas, muffins y pan fresco de masa madre.</p>
+                </div>
+            </a>
+
+        </div>
+    </div>
+
+    <footer style="margin-top: 50px; text-align: center; padding: 20px; border-top: 1px solid #ddd; background-color: #ffffff;">
+        <p style="margin: 0; color: #8c7462; font-size: 14px;">© 2026 Dulce Edén - Todos los derechos reservados.</p>
+        <div style="margin-top: 10px;">
+            <a href="/" style="color: #634832; text-decoration: none; font-size: 14px; margin-right: 15px; font-weight: 500;">Volver al inicio</a>
+            <a href="/admin" style="color: #ba8569; text-decoration: none; font-size: 12px; font-weight: 500;">🔐 Acceso Interno</a>
+        </div>
+    </footer>
+
+</body>
+</html>
